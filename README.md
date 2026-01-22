@@ -1,3 +1,11 @@
+http://16.112.116.66:8000/
+output of this project
+
+
+
+
+
+
 README.md (Summary)
 What the app does
 A simple FastAPI service exposing / and /health, configured via ConfigMap and deployed on Kubernetes.
